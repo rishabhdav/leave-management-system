@@ -37,4 +37,10 @@ public class AuthController {
         authService.logout(request);
         return ResponseEntity.noContent().build();
     }
+
+    @GetMapping("/hash")
+    public ResponseEntity<String> hash(@RequestParam String password) {
+        return ResponseEntity.ok(new org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder().encode(password));
+    }
+
 }
