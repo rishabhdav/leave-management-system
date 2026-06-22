@@ -1,0 +1,13 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.pagination-status {
+  font-size: 13px;
+  color: var(--color-ink-soft);
+  font-family: var(--font-mono);
+}

@@ -1,0 +1,49 @@
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 36px 32px;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.login-mark {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  background: var(--color-primary);
+}
+
+.login-brand h1 {
+  font-size: 19px;
+}
+
+.login-subtitle {
+  margin: 0 0 22px;
+  color: var(--color-ink-soft);
+  font-size: 13.5px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-form .btn-primary {
+  margin-top: 4px;
+  height: 40px;
+}

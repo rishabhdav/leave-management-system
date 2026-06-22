@@ -1,0 +1,30 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.badge-pending {
+  background: var(--color-amber-soft);
+  color: var(--color-amber);
+}
+
+.badge-approved {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.badge-rejected {
+  background: var(--color-rust-soft);
+  color: var(--color-rust);
+}
+
+.badge-cancelled {
+  background: var(--color-slate-soft);
+  color: var(--color-slate);
+}
